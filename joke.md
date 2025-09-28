@@ -1,0 +1,3 @@
+What do lawyers wear to court?
+
+Lawsuits.
